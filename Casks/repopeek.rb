@@ -1,6 +1,6 @@
 cask "repopeek" do
-  version "2026.06.04"
-  sha256 "b195c556c81e0c2999468d0f19cb4007a57d3d515971810d143dd3a600330891"
+  version "2026.07.26"
+  sha256 "1f8314194415cc6ed1bbb826c2ef1ed8f95a8539fa0044433aa92f55b296202e"
 
   url "https://github.com/weirdo-adam/RepoPeek/releases/download/v#{version}/RepoPeek-#{version}.zip"
   name "RepoPeek"
