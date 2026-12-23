@@ -76,6 +76,10 @@ jobs:
         shell: bash
         run: brew tap weirdo-adam/tap "$GITHUB_WORKSPACE"
 
+      - name: Trust local tap
+        shell: bash
+        run: brew trust --formula "${{ steps.meta.outputs.formula }}"
+
       - name: Sync updated formula to Homebrew tap
         if: steps.meta.outputs.source_url != ''
         shell: bash
@@ -150,6 +154,10 @@ jobs:
       - name: Tap local checkout
         shell: bash
         run: brew tap weirdo-adam/tap "$GITHUB_WORKSPACE"
+
+      - name: Trust local tap
+        shell: bash
+        run: brew trust --formula "${{ steps.meta.outputs.formula }}"
 
       - name: Sync updated formula to Homebrew tap
         if: steps.meta.outputs.source_url != ''
