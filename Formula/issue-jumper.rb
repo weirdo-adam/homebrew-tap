@@ -2,14 +2,14 @@ class IssueJumper < Formula
   desc "Jump from the current Git branch to its issue page"
   homepage "https://github.com/weirdo-adam/issue-jumper"
   url "https://github.com/weirdo-adam/issue-jumper/archive/refs/tags/" \
-      "v0.1.2.tar.gz"
-  sha256 "21f163b40c4e65db0786e738704c90f17eef32220b1604e422c7db2d3d195b1e"
+      "v0.1.3.tar.gz"
+  sha256 "b981cbe4def0b4a89a4888a6f918249dae677ba4556ce0a2dfdf3273540858a5"
   license "MIT"
   head "https://github.com/weirdo-adam/issue-jumper.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/weirdo-adam/homebrew-tap/releases/download/issue-jumper-0.1.2"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe: "27d43d94fe1e205436906b23b362205d3f0770f4ae373d297f560b35040cfb52"
+    root_url "https://github.com/weirdo-adam/homebrew-tap/releases/download/issue-jumper-0.1.3"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe: "0d5717974bdc29e0af7cedb55db07b1aee36b6962223c2a777becf1ac24d889e"
   end
 
   depends_on "rust" => :build
